@@ -114,9 +114,9 @@ BuildRequires: re2c
 Summary:  PHP scripting language for creating dynamic web sites
 Vendor:   cPanel, Inc.
 Name:     %{?scl_prefix}php
-Version:  8.4.28
+Version:  8.4.29
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4588 for more details
-%define release_prefix 4
+%define release_prefix 1
 Release:  %{release_prefix}%{?dist}.cpanel
 # All files licensed under PHP version 3.01, except
 # Zend is licensed under Zend
@@ -1634,6 +1634,9 @@ fi
 %files zip -f files.zip
 
 %changelog
+* Wed Dec 16 2026 Cory McIntire <cory.mcintire@webpros.com> - 8.4.29-1
+- EA-13706: Update ea-php84 from v8.4.28 to v8.4.29
+
 * Mon Nov 30 2026 Cory McIntire <cory.mcintire@webpros.com> - 8.4.28-4
 - EA-13677: Update php-litespeed to 8.5
 
